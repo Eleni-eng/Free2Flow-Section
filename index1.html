@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free2Flow</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+        
+        body {
+            background: #000;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .premium-section {
+            width: 100%;
+            max-width: 1200px;
+            background: #111;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #222;
+        }
+        
+        .header {
+            padding: 50px 40px 30px;
+            text-align: center;
+            border-bottom: 1px solid #222;
+        }
+        
+        h1 {
+            font-size: 48px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        
+        .h1-line {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .h1-line::before,
+        .h1-line::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+        }
+        
+        h2 {
+            font-size: 24px;
+            font-weight: 400;
+            color: #D4AF37;
+            display: inline;
+        }
+        
+        .subline {
+            display: block;
+            color: #aaa;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 40px;
+        }
+        
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #222;
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .card h3 {
+            color: #D4AF37;
+            font-size: 20px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .card p {
+            color: #ccc;
+            font-size: 16px;
+            line-height: 1.4;
+        }
+        
+        .cta-section {
+            padding: 40px;
+            text-align: center;
+            background: #0a0a0a;
+        }
+        
+        .cta-section h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        
+        .cta-button {
+            background: linear-gradient(135deg, #D4AF37, #FFD700);
+            color: #000;
+            border: none;
+            padding: 16px 40px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+        
+        .limited-spots {
+            color: #D4AF37;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 768px) {
+            .cards {
+                grid-template-columns: 1fr;
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 36px;
+            }
+            
+            h2 {
+                font-size: 20px;
+            }
+            
+            .header,
+            .cta-section {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="premium-section">
+        <div class="header">
+            <h1>Free2Flow</h1>
+            <div class="h1-line">
+                <h2>Scale Your Solo Business – Without Burnout</h2>
+            </div>
+            <span class="subline">A 6-week transformation for freelancers, digital nomads & premium service providers</span>
+        </div>
+        
+        <div class="cards">
+            <div class="card">
+                <h3>Predictable Six-Figure Income</h3>
+                <p>Consistent high-value revenue through systems</p>
+            </div>
+            <div class="card">
+                <h3>Premium Positioning</h3>
+                <p>Offers that attract elite clients</p>
+            </div>
+            <div class="card">
+                <h3>Automated Flow Systems</h3>
+                <p>Eliminate busywork for scalable growth</p>
+            </div>
+        </div>
+        
+        <div class="cta-section">
+            <h1>Secure Your Exclusive Spot Today</h1>
+            <button class="cta-button">Reserve Your Spot</button>
+            <p class="limited-spots">Limited spots available – Next cohort starts soon</p>
+        </div>
+    </section>
+</body>
+</html>
